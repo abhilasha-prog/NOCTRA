@@ -65,8 +65,10 @@ export async function spotifyApi(path, options={}) {
   const token=await getSpotifyToken();
   if(!token) throw new Error("Connect Spotify to continue.");
   const response=await fetch("https://api.spotify.com/v1"+path,{...options,headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",...(options.headers||{})}});
-  const data=await response.json();
-  if(!response.ok) throw new Error(data.error?.message || "Spotify request failed.");
+  const raw=await response.text();
+  let data={};
+  if(raw){try{data=JSON.parse(raw);}catch{data={};}}
+  if(!response.ok) throw new Error(data.error?.message || `Spotify request failed (${response.status}).`);
   return data;
 }
 export function loadSpotifySdk() {
