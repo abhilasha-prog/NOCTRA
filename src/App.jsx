@@ -17,7 +17,7 @@ const tracks = [
   {title:'Kala Chashma',artist:'Amar Arshi, Badshah',genre:'Bollywood',mood:['bollywood','throwback'],duration:'3:07',color:'art-yellow'},
   {title:'One Dance',artist:'Drake, Wizkid, Kyla',genre:'English pop',mood:['club','house'],duration:'2:54',color:'art-blue'},
   {title:'Starboy',artist:'The Weeknd, Daft Punk',genre:'English pop',mood:['club'],duration:'3:50',color:'art-violet'},
-  {title:'Brown Munde',artist:'AP Dhillon, Gurinder Gill',genre:'Punjabi',mood:['punjabi','house'],duration:'4: result',color:'art-orange'},
+  {title:'Brown Munde',artist:'AP Dhillon, Gurinder Gill',genre:'Punjabi',mood:['punjabi','house'],duration:'4:04',color:'art-orange'},
   {title:'Blinding Lights',artist:'The Weeknd',genre:'English pop',mood:['club','throwback'],duration:'3:20',color:'art-pink'},
   {title:'Iktara',artist:'Amit Trivedi, Kavita Seth',genre:'Bollywood',mood:['chill'],duration:'3:43',color:'art-violet'},
   {title:'Kho Gaye Hum Kahan',artist:'Jasleen Royal, Prateek Kuhad',genre:'Indie',mood:['chill'],duration:'3:32',color:'art-blue'},
