@@ -79,7 +79,7 @@ function App(){
       <section className="manifesto"><span className="manifesto-label">A NOTE FROM THE NIGHT SHIFT</span><p>THE RIGHT SONG<br/>CAN TURN A <em>MOMENT</em><br/>INTO A <em>MEMORY.</em></p><div className="manifesto-bottom"><span>MAKE ROOM FOR THE MUSIC.</span><span>NOCTRA® — ALWAYS AFTER HOURS</span></div></section>
     </main>
     <footer><a className="brand" href="#"><span className="brand-mark">N<span>✳</span></span><span>NOCTRA</span></a><span>MADE FOR NIGHTS THAT MATTER.</span><span>© 2026 NOCTRA / ALL SOUND, ALL NIGHT.</span></footer>
-    <div className="player-dock"><div className="dock-brand"><AudioLines size={18}/><span>NOCTRA RADIO</span></div><div className="dock-status"><span className={'equalizer '+(playing?'is-playing':'')}><i/><i/><i/><i/></span>{playing?'NOW PLAYING YOUR MIX':'{spotifyStatus || 'CONNECT SPOTIFY TO PLAY FULL TRACKS'}'}</div><button onClick={()=>setPlaying(!playing)} className="dock-play">{playing?'Ⅱ':<Play size={15} fill="currentColor"/>}</button></div>
+    <div className="player-dock"><div className="dock-brand"><AudioLines size={18}/><span>NOCTRA RADIO</span></div><div className="dock-status"><span className={'equalizer '+(playing?'is-playing':'')}><i/><i/><i/><i/></span>{playing ? 'NOW PLAYING YOUR MIX' : (spotifyStatus || 'CONNECT SPOTIFY TO PLAY FULL TRACKS')}</div><button onClick={()=>setPlaying(!playing)} className="dock-play">{playing?'Ⅱ':<Play size={15} fill="currentColor"/>}</button></div>
   </div>
 }
 export default App;
