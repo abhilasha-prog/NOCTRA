@@ -52,7 +52,7 @@ function App(){
   const generate=()=>{setPlaylist(true);setStep(2);setCurrent(0);setPlaying(false)};
   const share=async()=>{const text='My NOCTRA playlist: '+chosen.name+' — '+list.map(t=>t.title).join(', ');try{await navigator.clipboard.writeText(text);setCopied(true);setTimeout(()=>setCopied(false),1800)}catch{setCopied(false)}};
   return <div className="site-shell">
-    <header className="topbar"><a className="brand" href="#" onClick={()=>{setStep(0);setPlaylist(false)}}><span className="brand-mark">N<span>✳</span></span><span>NOCTRA</span></a><div className="top-center"><span className="live-dot"/> YOUR NIGHT. YOUR SOUND.</div><button className="nav-cta" onClick={()=>{setStep(0);document.getElementById('builder')?.scrollIntoView({behavior:'smooth'})}}>MAKE A PLAYLIST <ArrowDownRight size={15}/></button></header>
+    <header className="topbar"><a className="brand" href="#" onClick={()=>{setStep(0);setPlaylist(false)}}><span className="brand-mark">N<span>✳</span></span><span>NOCTRA</span></a><div className="top-center"><span className="live-dot"/> YOUR NIGHT. YOUR SOUND.</div><div className="nav-actions"><button className="spotify-connect" onClick={spotifyConnected?()=>{disconnectSpotify();setSpotifyConnected(false);setSpotifyStatus('Spotify disconnected');}:connect}>{spotifyConnected?'SPOTIFY CONNECTED':'CONNECT SPOTIFY'}</button><button className="nav-cta" onClick={()=>{setStep(0);document.getElementById('builder')?.scrollIntoView({behavior:'smooth'})}}>MAKE A PLAYLIST <ArrowDownRight size={15}/></button></div></header>
     <main>
       <section className="hero">
         <div className="hero-topline"><span>INDEPENDENT SOUND SYSTEM / EST. 2026</span><span>22°34' N &nbsp; 88°22' E</span></div>
